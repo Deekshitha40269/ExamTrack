@@ -13,7 +13,7 @@ import {
 import NavigationMenu from './NavigationMenu'
 import './Subjects.css'
 
-const API_URL = 'http://localhost:5000/api'
+const API_URL = 'https://examtrack-backend.onrender.com/api'
 
 function Subjects({ user, token, onNavigate, onLogout }) {
   const [subjects, setSubjects] = useState([])

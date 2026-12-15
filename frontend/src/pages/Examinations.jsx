@@ -15,7 +15,7 @@ import {
 import NavigationMenu from './NavigationMenu'
 import './Examinations.css'
 
-const API_URL = 'http://localhost:5000/api'
+const API_URL = 'https://examtrack-backend.onrender.com/api'
 
 const EXAM_TYPES = ['Mid-1', 'Mid-2', 'Sem']
 const DURATIONS = ['1', '2', '3', '4', '5', '6', '7', '8']

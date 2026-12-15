@@ -19,7 +19,7 @@ import {
 
 import './Dashboard.css'
 
-const API_URL = 'http://localhost:5000/api'
+const API_URL = 'https://examtrack-backend.onrender.com/api'
 
 function Dashboard({ onLogout, onNavigate, user, token }) {
   const fullName = user?.fullName || 'User'

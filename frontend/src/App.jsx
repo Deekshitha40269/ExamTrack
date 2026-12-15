@@ -23,7 +23,7 @@ import Reports from './pages/Reports'
 
 import './App.css'
 
-const API_URL = 'http://localhost:5000/api'
+const API_URL = 'https://examtrack-backend.onrender.com/api'
 
 function App() {
   const [showPassword, setShowPassword] = useState(false)

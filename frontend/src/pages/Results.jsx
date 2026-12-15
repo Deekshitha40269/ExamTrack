@@ -29,7 +29,7 @@ function Results({ token, onNavigate, onLogout }) {
         setError('')
 
         const response = await fetch(
-          'http://localhost:5000/api/marks',
+          'https://examtrack-backend.onrender.com/api/marks',
           {
             headers: {
               Authorization: `Bearer ${token}`

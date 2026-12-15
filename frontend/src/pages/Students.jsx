@@ -13,7 +13,7 @@ import {
 import NavigationMenu from './NavigationMenu'
 import './Students.css'
 
-const API_URL = 'http://localhost:5000/api/students'
+const API_URL = 'https://examtrack-backend.onrender.com/api/students'
 
 const DEPARTMENTS = [
   'Computer Science',

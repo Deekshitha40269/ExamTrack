@@ -18,7 +18,7 @@ import {
 import NavigationMenu from './NavigationMenu';
 import './Attendance.css';
 
-const API_URL = 'http://localhost:5000/api';
+const API_URL = 'https://examtrack-backend.onrender.com/api';
 
 const departments = [
   'Computer Science',

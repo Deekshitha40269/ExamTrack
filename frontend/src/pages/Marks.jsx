@@ -16,7 +16,7 @@ import {
 import NavigationMenu from './NavigationMenu'
 import './Marks.css'
 
-const API_URL = 'http://localhost:5000/api'
+const API_URL = 'https://examtrack-backend.onrender.com/api'
 const EXAM_OPTIONS = ['Mid-1', 'Mid-2', 'Sem']
 
 // Highlight matching search text
