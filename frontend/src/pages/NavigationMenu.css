@@ -1,0 +1,272 @@
+
+.examtrack-menu-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  border: none;
+  border-radius: 10px;
+  background: #f1edff;
+  color: #7048e8;
+  cursor: pointer;
+  transition: background 0.2s ease;
+  flex-shrink: 0;
+}
+
+.examtrack-menu-button:hover {
+  background: #e5dcff;
+}
+
+.examtrack-menu-backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(20, 15, 35, 0.45);
+  z-index: 1000;
+}
+
+.examtrack-navigation-menu {
+  position: fixed;
+  top: 0;
+  left: 0;
+  bottom: 0;
+  width: 280px;
+  max-width: 85vw;
+  background: #ffffff;
+  z-index: 1001;
+  display: flex;
+  flex-direction: column;
+  padding: 22px 18px;
+  box-shadow: 8px 0 30px rgba(20, 15, 35, 0.12);
+  animation: examtrack-menu-slide 0.2s ease-out;
+}
+
+@keyframes examtrack-menu-slide {
+  from {
+    transform: translateX(-100%);
+  }
+
+  to {
+    transform: translateX(0);
+  }
+}
+
+.examtrack-menu-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-bottom: 25px;
+  border-bottom: 1px solid #eeeaf5;
+}
+
+.examtrack-menu-brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #7048e8;
+  font-size: 21px;
+  font-weight: 700;
+}
+
+.examtrack-menu-header > button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  border: none;
+  border-radius: 8px;
+  background: #f4f1fb;
+  color: #51466b;
+  cursor: pointer;
+}
+
+.examtrack-menu-label {
+  margin: 25px 10px 12px;
+  color: #9992a8;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1.2px;
+}
+
+.examtrack-menu-links {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+
+.examtrack-menu-link {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  width: 100%;
+  padding: 13px 14px;
+  border: none;
+  border-radius: 9px;
+  background: transparent;
+  color: #625b70;
+  font-size: 14px;
+  font-weight: 500;
+  text-align: left;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.examtrack-menu-link:hover {
+  background: #f5f1ff;
+  color: #7048e8;
+}
+
+.examtrack-menu-link.active {
+  background: #eee8ff;
+  color: #7048e8;
+  font-weight: 600;
+}
+
+.examtrack-menu-bottom {
+  margin-top: auto;
+  padding-top: 18px;
+  border-top: 1px solid #eeeaf5;
+}
+
+.examtrack-menu-logout {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  width: 100%;
+  padding: 13px 14px;
+  border: none;
+  border-radius: 9px;
+  background: #fff0f0;
+  color: #d64545;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.examtrack-menu-logout:hover {
+  background: #ffe3e3;
+}
+
+.examtrack-menu-button {
+  width: 44px;
+  height: 44px;
+  border: none;
+  border-radius: 10px;
+  background: #6c3bd1;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  flex-shrink: 0;
+}
+
+.examtrack-menu-button:hover {
+  background: #5425b5;
+}
+
+.examtrack-menu-backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.45);
+  z-index: 1000;
+}
+
+.examtrack-navigation-menu {
+  position: fixed;
+  top: 0;
+  left: 0;
+  bottom: 0;
+  width: 280px;
+  max-width: 85vw;
+  background: white;
+  z-index: 1001;
+  padding: 24px 18px;
+  display: flex;
+  flex-direction: column;
+  box-shadow: 5px 0 20px rgba(0, 0, 0, 0.15);
+  animation: examtrackSlideIn 0.25s ease;
+}
+
+@keyframes examtrackSlideIn {
+  from {
+    transform: translateX(-100%);
+  }
+  to {
+    transform: translateX(0);
+  }
+}
+
+.examtrack-menu-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 35px;
+}
+
+.examtrack-menu-brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #6c3bd1;
+  font-size: 22px;
+  font-weight: 700;
+}
+
+.examtrack-menu-close {
+  border: none;
+  background: transparent;
+  color: #555;
+  cursor: pointer;
+}
+
+.examtrack-menu-label {
+  color: #999;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  margin-bottom: 14px;
+}
+
+.examtrack-menu-links {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.examtrack-menu-link {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  width: 100%;
+  padding: 13px 12px;
+  border: none;
+  border-radius: 9px;
+  background: transparent;
+  color: #555;
+  font-size: 14px;
+  text-align: left;
+  cursor: pointer;
+}
+
+.examtrack-menu-link:hover,
+.examtrack-menu-link.active {
+  background: #f0eaff;
+  color: #6c3bd1;
+}
+
+.examtrack-menu-logout {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  width: 100%;
+  padding: 13px 12px;
+  margin-top: auto;
+  border: none;
+  border-radius: 9px;
+  background: #fff0f0;
+  color: #d93636;
+  font-size: 14px;
+  cursor: pointer;
+}
